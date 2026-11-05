@@ -30,6 +30,8 @@ Polyvalent, je touche à toute la chaîne : du switch Cisco au poste utilisateur
 
 Un cockpit de supervision open source qui dessine toute l'infrastructure en direct (Internet, firewall, sites, switchs, serveurs, VM), même sans accès administrateur aux équipements réseau. Il assemble et configure Prometheus, Grafana, Loki et Zabbix, lit vCenter/ESXi et propose un diagnostic IA en option. Interface en français et en anglais, installation en une commande.
 
+👉 **[Démo en ligne, sans rien installer](https://b2zo0.github.io/netcockpit/)** · [Le code](https://github.com/B2ZO0/netcockpit) · [L'histoire du projet (dev.to)](https://dev.to/b2zo/im-a-junior-sysadmin-and-i-built-the-monitoring-cockpit-i-wanted-at-work-open-source-3pio)
+
 ### 📂 Autres projets
 
 - **[Projet-ServeurMC-Ansible](https://github.com/B2ZO0/Projet-ServeurMC-Ansible)** : déploiement automatique de conteneurs LXC sur Proxmox avec Ansible, de la création du conteneur à la configuration du service (cas d'usage : serveurs de jeu).

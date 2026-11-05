@@ -34,6 +34,11 @@ Un cockpit de supervision open source qui dessine toute l'infrastructure en dire
 
 ### 📂 Autres projets
 
+- **[ad-audit-report](https://github.com/B2ZO0/ad-audit-report)** : audit Active Directory en lecture seule, un score et les comptes à risque sur une page HTML (PowerShell).
+- **[ansible-debian-baseline](https://github.com/B2ZO0/ansible-debian-baseline)** : un serveur Debian ou Ubuntu prêt pour la production en un playbook (SSH, nftables, fail2ban, mises à jour).
+- **[netconfig-backup](https://github.com/B2ZO0/netconfig-backup)** : les configurations Cisco, FortiGate et UniFi sauvegardées et versionnées dans Git (Python).
+- **[sysadmin-toolbox](https://github.com/B2ZO0/sysadmin-toolbox)** : module PowerShell pour le quotidien (disques, redémarrages, services, ports, certificats, mots de passe).
+- **[proxmox-lab-terraform](https://github.com/B2ZO0/proxmox-lab-terraform)** : un lab de test complet sur Proxmox en une commande (Terraform, cloud-init).
 - **[Projet-ServeurMC-Ansible](https://github.com/B2ZO0/Projet-ServeurMC-Ansible)** : déploiement automatique de conteneurs LXC sur Proxmox avec Ansible, de la création du conteneur à la configuration du service (cas d'usage : serveurs de jeu).
 - **[ansible-pixelmon](https://github.com/B2ZO0/ansible-pixelmon)** : infrastructure de deux serveurs moddés sur Proxmox, entièrement déployée par playbook Ansible sur Debian 12.
 

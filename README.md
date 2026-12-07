@@ -1,6 +1,6 @@
 <div align="center">
 
-# Enzo Marechal
+<img src="assets/banner.gif" width="100%" alt="B2ZO0 · admin réseau &amp; systèmes junior" />
 
 **Administrateur réseau et systèmes junior**
 

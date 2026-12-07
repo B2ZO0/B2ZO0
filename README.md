@@ -7,7 +7,7 @@
 Polyvalent, je touche à toute la chaîne : du switch Cisco au poste utilisateur, en passant par les serveurs, les services et l'automatisation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-enzomarechal.fr-8a6cff?style=for-the-badge)](https://enzomarechal.fr)
-[![NetCockpit](https://img.shields.io/github/stars/B2ZO0/netcockpit?style=for-the-badge&label=NetCockpit%20%E2%AD%90&color=d16bff)](https://github.com/B2ZO0/netcockpit)
+[![NetCockpit](https://img.shields.io/badge/NetCockpit-%E2%AD%90%20projet%20phare-d16bff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/B2ZO0/netcockpit)
 
 </div>
 
